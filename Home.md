@@ -1,1 +1,1 @@
-Welcome to the github-grupp-1 wiki!
+Welcome to the NASA Explorer project wiki! This project uses NASA's APIs to display the Astronomy Picture of the Day (# APOD) and Mars Rover Photos. This wiki will help our team understand the project structure, setup, and development guidelines.
