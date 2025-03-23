@@ -7,6 +7,13 @@ Startsidan i NASA Explorer fungerar som en översikt och innehåller navigation 
 * Om projektet och teamet – Information om utvecklarna och API:et.
 * Dark/Light Mode – Möjlighet att växla mellan mörkt och ljust tema.
 
+## Dark/Light Mode Funktionalitet
+Alla sidor innehåller en knapp som låter användaren växla mellan mörkt och ljust tema.
+Knappen sparar valet i localStorage, så att temat bevaras vid omladdning av sidan.
+
+* Dark mode – Standardläge med en mörk bakgrund och ljus text.
+* Light mode – Ljusschema med vit bakgrund och mörk text.
+
 ## Arbetsgång
 * HTML - Ansvarig Linn med support av Ida
 * CSS - Ansvarig Ida med support av Linn
