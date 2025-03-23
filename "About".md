@@ -16,7 +16,7 @@ Denna sida ger en översikt av projektet, teamet bakom det och de teknologier so
 
 ---
 
-## 👨‍💻 **Teamet bakom NASA Explorer**  
+## **Teamet bakom NASA Explorer**  
 
 Projektet utvecklades av en grupp studenter som en del av en kurs.  
 
