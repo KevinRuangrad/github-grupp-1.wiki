@@ -37,3 +37,11 @@ Alla sidor innehåller en knapp som låter användaren växla mellan mörkt och 
 
 - **Dark mode** – Standardläge med en mörk bakgrund och ljus text.
 - **Light mode** – Ljusschema med vit bakgrund och mörk text.
+
+---
+
+## Arbetsgång
+* HTML - Ansvarig Ida med support av Linn
+* CSS - Ansvarig Ida med support av Linn
+* JS - 
+* Dark/light mode - Younes med support av Kevin och Linn
