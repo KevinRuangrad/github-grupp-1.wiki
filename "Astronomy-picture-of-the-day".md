@@ -37,3 +37,12 @@ APOD-funktionen hämtar data från **NASA:s APOD API**:
 - **CSS** - Ansvarig Kevin med support av Linn
 - **JS** - Ansvarig Kevin med support av Linn och Younes
 - **Dark/light mode** - Younes med support av Kevin och Linn
+
+---
+
+## **Vidareutveckling & Möjliga förbättringar**
+Möjliga framtida uppdateringar:
+
+* Favoritmarkera bilder för att spara APOD-bilder i en lista.
+* Sökfunktion för att filtrera bilder efter ämne.
+* Video-support – APOD kan ibland vara en video, och vi kan förbättra stödet för detta.
