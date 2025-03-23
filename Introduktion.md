@@ -7,25 +7,36 @@ Genom att använda NASA:s API kan vi erbjuda:
 * Foton från Mars-rovermissioner, inklusive bilder tagna av Curiosity och Perseverance.
 * Interaktivitet och ett mörkt tema, vilket förbättrar användarupplevelsen.
 
+---
+
 ## Syfte
 Projektet skapades som en del i kursen Versionshantering på Grit Academy. 
 Vår ide var att skapa en lättillgänglig och visuellt engagerande upplevelse av rymdforskning.
 
+---
+
 ### Gruppen
 Gupp 1 består utav:
-* Kevin Ruangrad
-* Younes Rahomoussa
-* Ida Lindkvist
-* Linn Ahlrot Sahlén
+| Utvecklare            | Ansvarsområde |
+|----------------------|----------------------------------|
+| **Kevin Ruangrad**  | Project lead, frontend development & API integration |
+| **Linn Ahlrot Sahlén** | Frontend development, API integration & navigation|
+| **Ida Lindkvist**   | Frontend development, CSS styling & copywriter |
+| **Younes Rahomoussa** | Frontend development, JavaScript |
+
+---
 
 ### Planering och Kommunikation
 Vi har främst kommunicerat via Discord.
 För att säkerställa att alla krav uppfylls samt för att veta vem som har gjort vad har vi använt oss utav Github Projects.
 Länk till vårt projekt hittar du här: [Github Projects Grupp 1](https://github.com/users/KevinRuangrad/projects/3)
 
+---
+
 ### Grafisk Profil och Mockups
 Lägg in bilderna här
 
+---
 
 ## Tekniker & API:er
 NASA Explorer är byggd med HTML, CSS och JavaScript.
@@ -34,9 +45,4 @@ De huvudsakliga API:erna som används:
 * [NASA APOD API](https://api.nasa.gov/) – Hämtar dagens astronomibild och information.
 * [NASA Mars Rover Photos API](https://api.nasa.gov/) – Hämtar bilder tagna av Mars-roverna.
 
-Webbapplikationen är responsiv och innehåller en dark mode-funktion, samt en dynamisk navigation för enkel åtkomst till alla sidor.
-
-
-
-
-* vem som gjort vad,  
+Webbapplikationen är responsiv och innehåller en dark mode-funktion, samt en dynamisk navigation för enkel åtkomst till alla sidor. 
