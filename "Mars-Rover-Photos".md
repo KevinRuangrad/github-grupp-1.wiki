@@ -1,5 +1,3 @@
-# Mars Rover Photos  
-
 NASA Explorer inkluderar en funktion där användaren kan bläddra bland bilder tagna av NASA:s **Mars-rovers**. 
 Användaren kan välja en kamera för att hämta bilder från Curiosity, Perseverance och andra Mars-rovers.
 
