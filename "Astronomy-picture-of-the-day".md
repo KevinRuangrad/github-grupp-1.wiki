@@ -1,5 +1,3 @@
-# Astronomy Picture of the Day (APOD)  
-
 NASA Explorer inkluderar en funktion där användaren kan se **NASA:s dagliga astronomibild**, känd som **Astronomy Picture of the Day (APOD)**. Varje dag hämtas en ny bild tillsammans med en beskrivning från NASA:s öppna API.  
 
 ---
