@@ -11,6 +11,14 @@ NASA Explorer inkluderar en funktion där användaren kan se **NASA:s dagliga as
 
 ---
 
+## **Dark/Light Mode Funktionalitet**
+Alla sidor innehåller en knapp som låter användaren växla mellan mörkt och ljust tema. Knappen sparar valet i localStorage, så att temat bevaras vid omladdning av sidan.
+
+- **Dark mode** – Standardläge med en mörk bakgrund och ljus text.
+- **Light mode** – Ljusschema med vit bakgrund och mörk text.
+
+---
+
 ## **Viktiga filer**  
 - **`subpages/apod.html`** – HTML-sidan som visar Astronomy Picture of the Day.  
 - **`css/style.css`** – Stilmallar för APOD-sektionen.  
@@ -22,13 +30,10 @@ NASA Explorer inkluderar en funktion där användaren kan se **NASA:s dagliga as
 APOD-funktionen hämtar data från **NASA:s APOD API**:  
  [NASA APOD API](https://api.nasa.gov/)  
 
-**Exempel på API-anrop:**  
-```bash
-GET https://api.nasa.gov/planetary/apod?api_key=DIN_API_NYCKEL
+---
 
-
-
-
-
-vad som finns, vem som gjort vad, hur det fungerar, vilket API för varje sida, dark/light mode
-html, css, js, api, funktioner
+## **Arbetsgång**
+- **HTML** - Ansvarig Kevin med support av Linn
+- **CSS** - Ansvarig Kevin med support av Linn
+- **JS** - Ansvarig Kevin med support av Linn och Younes
+- **Dark/light mode** - Younes med support av Kevin och Linn
