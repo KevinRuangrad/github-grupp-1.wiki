@@ -1,5 +1,3 @@
-# About – Om NASA Explorer 
-
 Denna sida ger en översikt av projektet, teamet bakom det och de teknologier som används.  
 
 ---
