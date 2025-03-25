@@ -34,7 +34,7 @@ Länk till vårt projekt hittar du här: [Github Projects Grupp 1](https://githu
 ---
 
 ### Grafisk Profil och Mockups
-Lägg in bilderna här
+
 
 ---
 
