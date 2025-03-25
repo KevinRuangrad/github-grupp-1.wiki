@@ -23,7 +23,6 @@ Projektet utvecklades av en grupp studenter som en del av en kurs.
 | Utvecklare            | Ansvarsområde |
 |----------------------|----------------------------------|
 | **Kevin Ruangrad**  | Project lead & API-integration |
-| **Rabia Mehboob**   | CSS-styling & UI-design        |
 | **Linn Ahlrot Sahlén** | Frontend & navigation        |
 | **Ida Lindkvist**   | Funktionalitet & kodstruktur  |
 | **Younes Rahomoussa** | JavaScript & interaktivitet  |
