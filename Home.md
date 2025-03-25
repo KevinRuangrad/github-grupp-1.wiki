@@ -7,6 +7,8 @@ Genom att använda NASA:s API kan vi erbjuda:
 * Foton från Mars-rovermissioner, inklusive bilder tagna av Curiosity och Perseverance.
 * Interaktivitet och ett mörkt tema, vilket förbättrar användarupplevelsen.
 
+Denna Wiki är författad av Ida Lindkvist
+
 ---
 
 ## Syfte
@@ -21,7 +23,7 @@ Gupp 1 består utav:
 |----------------------|----------------------------------|
 | **Kevin Ruangrad**  | Project lead, frontend development & API integration |
 | **Linn Ahlrot Sahlén** | Frontend development, API integration & navigation|
-| **Ida Lindkvist**   | Frontend development, CSS styling & copywriter |
+| **Ida Lindkvist**   | Frontend development, CSS styling & Wiki |
 | **Younes Rahomoussa** | Frontend development, JavaScript |
 
 ---
@@ -63,6 +65,7 @@ Denna sektion ger en översikt av hur NASA Explorer är organiserat, inklusive m
 * index.html - Startsidan
 * main.js - Huvudscript för API-anrop och funktionalitet
 * README.md - Dokumentation
+* Wiki - Dokumentation
 
 ## Viktiga filer och mappar 
 - **`index.html`** – Startsidan med navigation och välkomsttext.  
