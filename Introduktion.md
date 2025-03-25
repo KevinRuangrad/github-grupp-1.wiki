@@ -34,7 +34,9 @@ Länk till vårt projekt hittar du här: [Github Projects Grupp 1](https://githu
 ---
 
 ### Grafisk Profil och Mockups
-
+![Skiss över hemsidan](https://github.com/KevinRuangrad/github-grupp-1/blob/main/images/skiss.jpg)
+![Mockup](https://github.com/KevinRuangrad/github-grupp-1/blob/main/images/Mockup.jpg)
+![Wireframe](https://github.com/KevinRuangrad/github-grupp-1/blob/main/images/Wireframe.jpg)
 
 ---
 
